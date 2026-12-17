@@ -1,0 +1,17 @@
+{
+  "name": "암사동 리듬 마스터",
+  "short_name": "리듬마스터",
+  "description": "네온 라이트 터널 테마의 리듬 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#04030c",
+  "theme_color": "#04030c",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
